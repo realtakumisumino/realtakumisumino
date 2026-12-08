@@ -1,8 +1,8 @@
 <div align="center">
  
-<img src="[https://file.garden/aFCeBvmb4DlYDeVr/takumi-sumino-eito-aotsuki-gif-takumi-sumino-eito-aotsuki-th.gif]" width="100%" alt="banner">
+<img src="https://file.garden/aFCeBvmb4DlYDeVr/takumi-sumino-eito-aotsuki-gif-takumi-sumino-eito-aotsuki-th.gif" width="100%" alt="banner">
  
-# ꒰ ✦ welcome to Webby's page ✦ ꒱
+# ꒰ ✦ WELCOME TO MY PAGE!! ✦ ꒱
  
 <img src="https://placehold.co/150x150/f5d9ff/2b2038?text=icon" width="150" alt="my icon">
  
