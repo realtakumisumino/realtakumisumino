@@ -43,7 +43,7 @@
 <summary><b>☆ before you interact (click me)</b></summary>
 <br>
  
-- **int if:** [YOUR IN ANY OF MY FANDOMS!!! My main ones are south park and THLLDA at the moment! though i have all of them in my strawpage!!]
+- **int if:** > YOUR IN ANY OF MY FANDOMS!!! My main ones are south park and THLLDA at the moment! though i have all of them in my strawpage!!
 - **dni if:** 
 > Homophobic, Transphobic, Xenophobic, Islamophobic, etc.
 > Misogynistic
