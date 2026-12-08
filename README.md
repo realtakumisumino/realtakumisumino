@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="[https://file.garden/aFCeBvmb4DlYDeVr/0fdf3db89e5e4c49e2d2f77b6aebffa7.jpg]" width="100%" alt="banner">
+<img src="[https://file.garden/aFCeBvmb4DlYDeVr/takumi-sumino-eito-aotsuki-gif-takumi-sumino-eito-aotsuki-th.gif]" width="100%" alt="banner">
  
 # ꒰ ✦ welcome to Webby's page ✦ ꒱
  
