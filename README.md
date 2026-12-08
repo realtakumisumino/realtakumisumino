@@ -19,16 +19,16 @@
   </tr>
   <tr>
     <td valign="top">
-      ・ call me Webby<br>
+      ・ [call me Webby]<br>
       ・ [Im 16]<br>
       ・ [Im very nervous of people so bare with me!]<br>
       ・ [Feeling happy!]
     </td>
     <td valign="top">
-      ・ [game]<br>
-      ・ [show]<br>
-      ・ [music]<br>
-      ・ [hobby]
+      ・ [Pony Town]<br>
+      ・ [SP]<br>
+      ・ [Matt Dusk]<br>
+      ・ [Art]
     </td>
   </tr>
 </table>
