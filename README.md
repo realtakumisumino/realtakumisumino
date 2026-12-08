@@ -44,7 +44,8 @@
 <br>
  
 - **int if:** [YOUR IN ANY OF MY FANDOMS!!! My main ones are south park and THLLDA at the moment! though i have all of them in my strawpage!!]
-- **dni if:** [ > Homophobic, Transphobic, Xenophobic, Islamophobic, etc.
+- **dni if:** [ 
+> Homophobic, Transphobic, Xenophobic, Islamophobic, etc.
 > Misogynistic
 > Racist, Sexist, Ableist, Discrimination, etc.
 > Invalidates A Person's Pronouns / Gender / Identity
