@@ -1,16 +1,91 @@
-## Hi there 👋
-
-<!--
-**realtakumisumino/realtakumisumino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+ 
+<img src="https://placehold.co/800x200/2b2038/f5d9ff?text=your+banner+here" width="100%" alt="banner">
+ 
+# ꒰ ✦ welcome to Webby's page ✦ ꒱
+ 
+<img src="https://placehold.co/150x150/f5d9ff/2b2038?text=icon" width="150" alt="my icon">
+ 
+**[Any but They/It Pref]** ・ **[PST]** ・ **[6w7 sp/so 628]**
+ 
+⋆｡°✩ ──────────── ✩°｡⋆
+ 
+</div>
+ 
+<table align="center">
+  <tr>
+    <th>♡ about me</th>
+    <th>✧ interests</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      ・ call me Webby<br>
+      ・ [fun fact]<br>
+      ・ [another fun fact]<br>
+      ・ [current mood]
+    </td>
+    <td valign="top">
+      ・ [game]<br>
+      ・ [show]<br>
+      ・ [music]<br>
+      ・ [hobby]
+    </td>
+  </tr>
+</table>
+ 
+<div align="center">
+ 
+⋆｡°✩ ──────────── ✩°｡⋆
+ 
+</div>
+ 
+<details>
+<summary><b>☆ before you interact (click me)</b></summary>
+<br>
+ 
+- **int if:** [text]
+- **dni if:** [text]
+- **please note:** [text]
+ 
+</details>
+ 
+<details>
+<summary><b>☆ my OCs</b></summary>
+<br>
+ 
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://placehold.co/120x160?text=OC+1" width="120" alt="OC 1"><br>
+      <b>[name]</b><br><sub>[fandom]</sub>
+    </td>
+    <td align="center">
+      <img src="https://placehold.co/120x160?text=OC+2" width="120" alt="OC 2"><br>
+      <b>[name]</b><br><sub>[fandom]</sub>
+    </td>
+    <td align="center">
+      <img src="https://placehold.co/120x160?text=OC+3" width="120" alt="OC 3"><br>
+      <b>[name]</b><br><sub>[fandom]</sub>
+    </td>
+  </tr>
+</table>
+ 
+</details>
+ 
+<details>
+<summary><b>☆ find me elsewhere</b></summary>
+<br>
+ 
+- Discord: [username]
+- [Strawpage](https://example.com)
+- [Other link](https://example.com)
+ 
+</details>
+ 
+<div align="center">
+ 
+<br>
+ 
+<sub>✦ thanks for visiting! ✦</sub>
+ 
+</div>
