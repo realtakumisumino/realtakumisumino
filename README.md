@@ -20,9 +20,9 @@
   <tr>
     <td valign="top">
       ・ call me Webby<br>
-      ・ [fun fact]<br>
-      ・ [another fun fact]<br>
-      ・ [current mood]
+      ・ [Im 16]<br>
+      ・ [Im very nervous of people so bare with me!]<br>
+      ・ [Feeling happy!]
     </td>
     <td valign="top">
       ・ [game]<br>
