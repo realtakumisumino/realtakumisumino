@@ -66,11 +66,11 @@
     </td>
     <td align="center">
       <img src="https://placehold.co/120x160?text=OC+2" width="120" alt="OC 2"><br>
-      <b>[name]</b><br><sub>[fandom]</sub>
+      <b>[PLACEHOLDER]</b><br><sub>[fandom]</sub>
     </td>
     <td align="center">
       <img src="https://placehold.co/120x160?text=OC+3" width="120" alt="OC 3"><br>
-      <b>[name]</b><br><sub>[fandom]</sub>
+      <b>[PLACEHOLDER]</b><br><sub>[fandom]</sub>
     </td>
   </tr>
 </table>
@@ -82,8 +82,10 @@
 <br>
  
 - Discord: [username]
-- [Strawpage](https://example.com)
-- [Other link](https://example.com)
+- [Strawpage](https://animetakumi.straw.page/)
+- [Roblox](https://www.roblox.com/users/1294904449/profile?nl=true)
+- [ATA Book](https://realtakumisumino.atabook.org/)
+- [Pronouns CC](https://pronouns.cc/@xXWebbyLifeXx)
  
 </details>
  
@@ -91,6 +93,6 @@
  
 <br>
  
-<sub>✦ thanks for visiting! ✦</sub>
+<sub>✦ THANKS FOR SAYING HI! ✦</sub>
  
 </div>
