@@ -83,7 +83,7 @@
 <summary><b>☆ find me elsewhere</b></summary>
 <br>
  
-- Discord: [username]
+- Discord: [realtakumisumino]
 - [Strawpage](https://animetakumi.straw.page/)
 - [Roblox](https://www.roblox.com/users/1294904449/profile?nl=true)
 - [ATA Book](https://realtakumisumino.atabook.org/)
