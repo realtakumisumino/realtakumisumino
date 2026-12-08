@@ -21,7 +21,7 @@
     <td valign="top">
       ・ [call me Webby]<br>
       ・ [Im 16]<br>
-      ・ [Im very nervous of people so bare with me!]<br>
+      ・ [im VERY lgbtq+]<br>
       ・ [Feeling happy!]
     </td>
     <td valign="top">
@@ -50,7 +50,7 @@
 > Racist, Sexist, Ableist, Discrimination, etc.
 > Invalidates A Person's Pronouns / Gender / Identity
 > Pedophile, Sexualizes Minors, Jokes About R×pe, etc.
-- **please note:** [text]
+- **please note:** [Im a very nervous and anxious lad when i first meet others PLEASE bare with me i will DIE]
  
 </details>
  
@@ -61,8 +61,8 @@
 <table>
   <tr>
     <td align="center">
-      <img src="https://placehold.co/120x160?text=OC+1" width="120" alt="OC 1"><br>
-      <b>[name]</b><br><sub>[fandom]</sub>
+      <img src="https://file.garden/aFCeBvmb4DlYDeVr/Untitled241_20261101215742.png" width="120" alt="OC 1"><br>
+      <b>[Emilio]</b><br><sub>[SP]</sub>
     </td>
     <td align="center">
       <img src="https://placehold.co/120x160?text=OC+2" width="120" alt="OC 2"><br>
