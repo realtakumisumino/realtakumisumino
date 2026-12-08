@@ -4,7 +4,7 @@
  
 # ꒰ ✦ WELCOME TO MY PAGE!! ✦ ꒱
  
-<img src="https://file.garden/aFCeBvmb4DlYDeVr/b54702cd-c71a-450d-82fe-461a6ac45541.webp" width="150" alt="my icon">
+<img src="https://file.garden/aFCeBvmb4DlYDeVr/b54702cd-c71a-450d-82fe-461a6ac45541.webp" width="250" alt="my icon">
  
 **[Any but They/It Pref]** ・ **[PST]** ・ **[6w7 sp/so 628]**
  
