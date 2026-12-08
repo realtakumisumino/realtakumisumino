@@ -51,7 +51,8 @@
 > Racist, Sexist, Ableist, Discrimination, etc.
 > Invalidates A Person's Pronouns / Gender / Identity
 > Pedophile, Sexualizes Minors, Jokes About R×pe, etc.
-- **please note:** [Im a very nervous and anxious lad when i first meet others PLEASE bare with me i will DIE]
+- **please note:** 
+> Im a very nervous and anxious lad when i first meet others PLEASE bare with me i will DIE
  
 </details>
  
