@@ -32,6 +32,8 @@
     </td>
   </tr>
 </table>
+
+[![Last.fm](https://vercel.app)](https://last.fm)
  
 <div align="center">
  
