@@ -33,7 +33,7 @@
   </tr>
 </table>
 
-![My scrobbles](https://lastfm-recently-played.webbyonthetoe69.workers.dev/svg?user=webbyonthetoe69)
+![My scrobbles](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=webbyonthetoe69)
  
 <div align="center">
  
