@@ -33,7 +33,7 @@
   </tr>
 </table>
 
-[![Last.fm](https://vercel.app)](https://last.fm)
+[![My scrobbles](https://workers.dev)]([https://last.fm](https://www.last.fm/user/webbyonthetoe69))
  
 <div align="center">
  
