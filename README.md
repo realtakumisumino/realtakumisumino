@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="https://file.garden/aFCeBvmb4DlYDeVr/takumi-sumino-eito-aotsuki-gif-takumi-sumino-eito-aotsuki-th.gif" width="50%" alt="banner">
+<img src="https://file.garden/aFCeBvmb4DlYDeVr/New%20board%20(23).png" width="50%" alt="banner">
  
 # ꒰ ✦ WELCOME TO MY PAGE!! ✦ ꒱
  
